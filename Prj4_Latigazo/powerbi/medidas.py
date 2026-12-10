@@ -441,7 +441,7 @@ def html_juego():
         "_te > 0, _tprovElCap & \" se ha quedado corto: <b>aún te debe \" & _te & \" cajas</b>.\", "
         "_k > 2 && _st > 2.5 * _med1, \"Tienes stock para \" & INT ( _st / _med1 ) & \" semanas: <b>cada caja parada cuesta 1 € a la semana</b>.\", "
         f"_k = 1, {lit('Todo está en calma. <b>Cada caja en tu almacén cuesta 1 € a la semana.</b>')}, "
-        "\"Lo que pidas hoy llega en la <b>semana \" & ( _k + 3 ) & \"</b>, si \" & _tprovEl & \" tiene.\" )",
+        "\"Lo que pidas hoy llega en la <b>semana \" & ( _k + 3 ) & \"</b>\" & IF ( _p = 3, \".\", \", si \" & _tprovEl & \" tiene.\" ) )",
         f"VAR _avisoIco = IF ( _k >= {T - 2} || _pd > 0 || _te > 0, {lit(ico('alerta', 13))}, {lit(ico('bombilla', 13))} )",
     ]
 
@@ -484,7 +484,7 @@ def html_juego():
         "<div class='ab cb' style='left:676px;top:78px;width:246px;height:32px'>", D("_codigo"), "</div>",
         f"<div class='ab h3' style='left:972px;top:34px;font-size:17px'>En camino hacia ti</div><div class='ab' style='left:1228px;top:36px;color:#6B7080'>{ico('flecha', 15)}</div>",
         f"<div class='ab ch' style='left:972px;top:330px;width:272px;display:flex;gap:6px'>{ico('info', 14)}<span>",
-        D(f"IF ( _k + 3 > {T}, \"Lo que pidas ya no llegará antes del final de la partida.\", \"Lo que pidas hoy llega en la semana \" & ( _k + 3 ) & \", si \" & _tprovEl & \" tiene.\" )"),
+        D(f"IF ( _k + 3 > {T}, \"Lo que pidas ya no llegará antes del final de la partida.\", \"Lo que pidas hoy llega en la semana \" & ( _k + 3 ) & IF ( _p = 3, \".\", \", si \" & _tprovEl & \" tiene.\" ) )"),
         "</span></div></div>",
     ], "Fondo de la página de cada semana: paneles, marca, navegación, título, tus pedidos y el plazo de entrega. "
        "No usa la simulación.", estilo="fondo")
