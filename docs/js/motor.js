@@ -1,5 +1,5 @@
-// Motor de Latigazo: las reglas del juego. Es una traducción literal de Prj4_Latigazo/motor/motor.py
-// (mismo orden de operaciones, mismo redondeo) y se comprueba contra él con Prj4_Latigazo/pruebas/comprobar_motor.mjs.
+// Motor de Bullwhip: las reglas del juego. Es una traducción literal de Prj4_Bullwhip/motor/motor.py
+// (mismo orden de operaciones, mismo redondeo) y se comprueba contra él con Prj4_Bullwhip/pruebas/comprobar_motor.mjs.
 //
 // Eslabones: 0 tienda, 1 mayorista, 2 distribuidor, 3 fábrica. Cada semana, en este orden:
 //   1. llega el camión que salió hace 2 semanas;

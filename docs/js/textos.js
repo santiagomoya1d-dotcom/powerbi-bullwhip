@@ -3,7 +3,7 @@
 
 const ES = {
   lang: 'es',
-  titulo: 'Latigazo · el juego del efecto látigo',
+  titulo: 'Bullwhip · el juego del efecto látigo',
   subtitulo: 'El juego del efecto látigo',
   nav: { partida: 'Partida', reglas: 'Cómo se juega', resultado: 'Resultado' },
   otroIdioma: 'EN', otroIdiomaEtiqueta: 'Read in English',
@@ -111,7 +111,7 @@ const ES = {
   mejorExplica: 'La mejor partida es la de menor coste que ha encontrado el ordenador probando millones de secuencias, sabiendo de antemano la demanda.',
   compartir: 'Compartir resultado', otroPapel: 'Jugar con otro papel', repetir: 'Repetir este papel',
   descargar: 'Descargar imagen', copiar: 'Copiar texto', copiado: 'Texto copiado',
-  textoCompartir: (p, coste, nota, tipico, mejor, url) => `He jugado a Latigazo ${ES.comoPapel[p]}: ${coste}, nota ${nota}/100 (jugador típico: ${tipico}; la mejor partida: ${mejor}). ¿Lo haces mejor? ${url}`,
+  textoCompartir: (p, coste, nota, tipico, mejor, url) => `He jugado a Bullwhip ${ES.comoPapel[p]}: ${coste}, nota ${nota}/100 (jugador típico: ${tipico}; la mejor partida: ${mejor}). ¿Lo haces mejor? ${url}`,
   imgPapel: (p, T) => `${ES.papel[p]} · ${T} semanas`,
   imgNota: (n, mejor) => `Nota ${n}/100 · la mejor partida: ${mejor}`,
   imgPie: 'Mis 24 pedidos · ¿lo haces mejor?',
@@ -145,7 +145,7 @@ const ES = {
 
 const EN = {
   lang: 'en',
-  titulo: 'Latigazo · the bullwhip effect game',
+  titulo: 'Bullwhip · the supply chain game',
   subtitulo: 'The bullwhip effect game',
   nav: { partida: 'Game', reglas: 'How to play', resultado: 'Result' },
   otroIdioma: 'ES', otroIdiomaEtiqueta: 'Leer en español',
@@ -249,7 +249,7 @@ const EN = {
   mejorExplica: 'The best game is the lowest cost the computer found by trying millions of order sequences, knowing the demand in advance.',
   compartir: 'Share result', otroPapel: 'Play another role', repetir: 'Replay this role',
   descargar: 'Download image', copiar: 'Copy text', copiado: 'Text copied',
-  textoCompartir: (p, coste, nota, tipico, mejor, url) => `I played Latigazo ${EN.comoPapel[p]}: ${coste}, score ${nota}/100 (typical player: ${tipico}; best game: ${mejor}). Can you beat it? ${url}`,
+  textoCompartir: (p, coste, nota, tipico, mejor, url) => `I played Bullwhip ${EN.comoPapel[p]}: ${coste}, score ${nota}/100 (typical player: ${tipico}; best game: ${mejor}). Can you beat it? ${url}`,
   imgPapel: (p, T) => `${EN.papel[p]} · ${T} weeks`,
   imgNota: (n, mejor) => `Score ${n}/100 · best game: ${mejor}`,
   imgPie: 'My 24 orders · can you beat it?',

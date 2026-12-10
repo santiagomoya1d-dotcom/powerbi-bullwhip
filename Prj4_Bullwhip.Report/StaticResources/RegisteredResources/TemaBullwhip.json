@@ -1,0 +1,44 @@
+{
+  "name": "Bullwhip",
+  "dataColors": ["#A1A5AF", "#8B5CF6", "#16A34A", "#4F46E5", "#FF5A1F", "#F59E0B", "#EF4444", "#6B7080"],
+  "foreground": "#121318",
+  "foregroundNeutralSecondary": "#3B3D46",
+  "foregroundNeutralTertiary": "#6B7080",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F4F5F7",
+  "backgroundNeutral": "#ECEDF1",
+  "tableAccent": "#4F46E5",
+  "good": "#16A34A",
+  "neutral": "#F59E0B",
+  "bad": "#EF4444",
+  "textClasses": {
+    "callout": {"fontSize": 27, "fontFace": "'Segoe UI Variable Display', 'Segoe UI Semibold', 'Segoe UI', sans-serif", "color": "#121318"},
+    "title": {"fontSize": 12, "fontFace": "'Segoe UI Variable Display', 'Segoe UI Semibold', 'Segoe UI', sans-serif", "color": "#121318"},
+    "header": {"fontSize": 12, "fontFace": "'Segoe UI Variable Display', 'Segoe UI Semibold', 'Segoe UI', sans-serif", "color": "#121318"},
+    "label": {"fontSize": 10, "fontFace": "'Segoe UI Variable Display', 'Segoe UI', sans-serif", "color": "#6B7080"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": false, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": false}],
+        "dropShadow": [{"show": false}],
+        "visualHeader": [{"show": false}],
+        "title": [{"fontColor": {"solid": {"color": "#121318"}}, "fontSize": 12, "fontFamily": "'Segoe UI Variable Display', 'Segoe UI Semibold', 'Segoe UI', sans-serif"}],
+        "categoryAxis": [{"labelColor": {"solid": {"color": "#6B7080"}}, "titleColor": {"solid": {"color": "#6B7080"}}, "gridlineColor": {"solid": {"color": "#ECEDF1"}}, "showAxisTitle": false}],
+        "valueAxis": [{"labelColor": {"solid": {"color": "#6B7080"}}, "titleColor": {"solid": {"color": "#6B7080"}}, "gridlineColor": {"solid": {"color": "#ECEDF1"}}, "showAxisTitle": false}],
+        "legend": [{"labelColor": {"solid": {"color": "#3B3D46"}}}],
+        "labels": [{"color": {"solid": {"color": "#121318"}}}],
+        "subTitle": [{"show": false}],
+        "divider": [{"show": false}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#AEB6C4"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#8E99AE"}}, "transparency": 0}]
+      }
+    },
+    "slicer": {"*": {"header": [{"show": false}]}}
+  }
+}

@@ -1,0 +1,131 @@
+/// Pedidos de la mejor partida encontrada para cada papel (Prj4_Bullwhip/motor/mejor_partida.json).
+table 'Mejor partida'
+	isHidden
+	lineageTag: 38dbe6be-7b93-5e60-8211-975b16184fda
+
+	column 'Índice'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1c429701-0b21-5c7f-90e7-ae9969bf374c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Índice]
+
+	column Semana
+		dataType: int64
+		formatString: 0
+		lineageTag: ba4e89f3-9142-53cc-8cb2-230f46285187
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Semana]
+
+	column Pedido
+		dataType: int64
+		formatString: 0
+		lineageTag: 9396e7cd-2cc1-5128-8c82-fb05a1efb77c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Pedido]
+
+	partition 'Mejor partida' = calculated
+		mode: import
+		source =
+				DATATABLE ( "Índice", INTEGER, "Semana", INTEGER, "Pedido", INTEGER, {
+					{ 0, 1, 0 },
+					{ 0, 2, 20 },
+					{ 0, 3, 5 },
+					{ 0, 4, 8 },
+					{ 0, 5, 12 },
+					{ 0, 6, 13 },
+					{ 0, 7, 12 },
+					{ 0, 8, 12 },
+					{ 0, 9, 11 },
+					{ 0, 10, 12 },
+					{ 0, 11, 13 },
+					{ 0, 12, 12 },
+					{ 0, 13, 12 },
+					{ 0, 14, 11 },
+					{ 0, 15, 12 },
+					{ 0, 16, 12 },
+					{ 0, 17, 13 },
+					{ 0, 18, 12 },
+					{ 0, 19, 11 },
+					{ 0, 20, 12 },
+					{ 0, 21, 12 },
+					{ 0, 22, 11 },
+					{ 0, 23, 12 },
+					{ 0, 24, 12 },
+					{ 1, 1, 0 },
+					{ 1, 2, 14 },
+					{ 1, 3, 14 },
+					{ 1, 4, 9 },
+					{ 1, 5, 7 },
+					{ 1, 6, 14 },
+					{ 1, 7, 14 },
+					{ 1, 8, 14 },
+					{ 1, 9, 13 },
+					{ 1, 10, 13 },
+					{ 1, 11, 10 },
+					{ 1, 12, 12 },
+					{ 1, 13, 12 },
+					{ 1, 14, 12 },
+					{ 1, 15, 11 },
+					{ 1, 16, 12 },
+					{ 1, 17, 12 },
+					{ 1, 18, 13 },
+					{ 1, 19, 12 },
+					{ 1, 20, 12 },
+					{ 1, 21, 11 },
+					{ 1, 22, 12 },
+					{ 1, 23, 12 },
+					{ 1, 24, 11 },
+					{ 2, 1, 0 },
+					{ 2, 2, 7 },
+					{ 2, 3, 15 },
+					{ 2, 4, 16 },
+					{ 2, 5, 11 },
+					{ 2, 6, 12 },
+					{ 2, 7, 11 },
+					{ 2, 8, 18 },
+					{ 2, 9, 15 },
+					{ 2, 10, 15 },
+					{ 2, 11, 13 },
+					{ 2, 12, 11 },
+					{ 2, 13, 10 },
+					{ 2, 14, 10 },
+					{ 2, 15, 10 },
+					{ 2, 16, 10 },
+					{ 2, 17, 11 },
+					{ 2, 18, 12 },
+					{ 2, 19, 13 },
+					{ 2, 20, 13 },
+					{ 2, 21, 13 },
+					{ 2, 22, 13 },
+					{ 2, 23, 13 },
+					{ 2, 24, 13 },
+					{ 3, 1, 0 },
+					{ 3, 2, 8 },
+					{ 3, 3, 9 },
+					{ 3, 4, 9 },
+					{ 3, 5, 10 },
+					{ 3, 6, 13 },
+					{ 3, 7, 16 },
+					{ 3, 8, 19 },
+					{ 3, 9, 21 },
+					{ 3, 10, 22 },
+					{ 3, 11, 21 },
+					{ 3, 12, 18 },
+					{ 3, 13, 13 },
+					{ 3, 14, 9 },
+					{ 3, 15, 5 },
+					{ 3, 16, 3 },
+					{ 3, 17, 3 },
+					{ 3, 18, 5 },
+					{ 3, 19, 9 },
+					{ 3, 20, 13 },
+					{ 3, 21, 15 },
+					{ 3, 22, 9 },
+					{ 3, 23, 13 },
+					{ 3, 24, 15 }
+				} )
+

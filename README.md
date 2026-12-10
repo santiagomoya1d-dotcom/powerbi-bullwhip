@@ -1,14 +1,14 @@
-# Latigazo · el juego del efecto látigo, en la web y dentro de Power BI
+# Bullwhip · el juego del efecto látigo, en la web y dentro de Power BI
 
 **Un juego de cadena de suministro. Llevas la tienda, el mayorista, el distribuidor o la fábrica y cada semana decides cuántas cajas pides. El cliente apenas cambia lo que compra, pero aguas arriba los pedidos se disparan y luego se hunden. Se juega en el navegador y también dentro de Power BI.**
 
 Juego original con datos ficticios. Construido con IA (Claude) como compañero de desarrollo. Forma parte de una serie de proyectos con Power BI, tras [el almacén isométrico](https://github.com/santiagomoya1d-dotcom/powerbi-almacen-isometrico) y [la torre de control global](https://github.com/santiagomoya1d-dotcom/powerbi-torre-control-global).
 
-**Juega en el navegador, sin instalar nada: [santiagomoya1d-dotcom.github.io/powerbi-latigazo](https://santiagomoya1d-dotcom.github.io/powerbi-latigazo/).** Funciona en el móvil y en el ordenador, en español y en inglés. Son 24 semanas, unos 3 minutos.
+**Juega en el navegador, sin instalar nada: [santiagomoya1d-dotcom.github.io/powerbi-bullwhip](https://santiagomoya1d-dotcom.github.io/powerbi-bullwhip/).** Funciona en el móvil y en el ordenador, en español y en inglés. Son 24 semanas, unos 3 minutos.
 
-![Una partida en la semana 11, jugando como distribuidor: stock, lo que debes, el coste, el saldo de cajas, los movimientos de la semana, lo que viene en camino y el pedido que vas a hacer](docs/captura-latigazo.webp)
+![Una partida en la semana 11, jugando como distribuidor: stock, lo que debes, el coste, el saldo de cajas, los movimientos de la semana, lo que viene en camino y el pedido que vas a hacer](docs/captura-bullwhip.webp)
 
-> **English summary.** Latigazo ("whiplash") is an original supply chain game about the bullwhip effect, playable in the browser and inside Power BI. You run one link of a four-link chain (store, wholesaler, distributor or factory) and the other three are bots. Every week you decide how many boxes to order, and what you order arrives three weeks later. Every box in stock costs €1 a week and every box you owe costs €3 a week. Customer demand moves from 10 to about 12 boxes a week and nothing else changes, yet with four bots the factory's orders swing between 0 and 30. At the end you see your cost against the best game the computer found (knowing future demand) and against a typical player (a bot in your seat), as a score from 0 to 100, and the whole chain is revealed. The web version is plain JavaScript with no libraries (about 110 KB), mobile first, in Spanish and English. The Power BI version runs the same game with native slicers, buttons and bookmarks plus HTML Content Secure, a Microsoft-certified visual: one page per week, a keypad slicer per week, and DAX that re-simulates the whole chain from your orders on every turn (about 1.2 to 2 s). Every card is a visual of its own, and the role is a calculation group, so Power BI only computes the chain of the role you play. An analysis page runs the all-bot chain in five scenarios: the official one, a shorter and a longer lead time, shared sales data and flat demand. Both versions are checked against the same Python reference engine and give the same values, week by week. The report is stored as code (PBIP / PBIR / TMDL) and is generated entirely by a Python script. AI agents get instructions in `AGENTS.md`.
+> **English summary.** Bullwhip is an original supply chain game about the bullwhip effect, playable in the browser and inside Power BI. You run one link of a four-link chain (store, wholesaler, distributor or factory) and the other three are bots. Every week you decide how many boxes to order, and what you order arrives three weeks later. Every box in stock costs €1 a week and every box you owe costs €3 a week. Customer demand moves from 10 to about 12 boxes a week and nothing else changes, yet with four bots the factory's orders swing between 0 and 30. At the end you see your cost against the best game the computer found (knowing future demand) and against a typical player (a bot in your seat), as a score from 0 to 100, and the whole chain is revealed. The web version is plain JavaScript with no libraries (about 110 KB), mobile first, in Spanish and English. The Power BI version runs the same game with native slicers, buttons and bookmarks plus HTML Content Secure, a Microsoft-certified visual: one page per week, a keypad slicer per week, and DAX that re-simulates the whole chain from your orders on every turn (about 1.2 to 2 s). Every card is a visual of its own, and the role is a calculation group, so Power BI only computes the chain of the role you play. An analysis page runs the all-bot chain in five scenarios: the official one, a shorter and a longer lead time, shared sales data and flat demand. Both versions are checked against the same Python reference engine and give the same values, week by week. The report is stored as code (PBIP / PBIR / TMDL) and is generated entirely by a Python script. AI agents get instructions in `AGENTS.md`.
 
 ![Tres pantallas en el móvil: elegir papel, una semana de la partida con el teclado para pedir y el resultado con la nota](docs/captura-movil.webp)
 
@@ -42,7 +42,7 @@ La nota va de 0 a 100: `100 × (típico − tu coste) ÷ (típico − mejor)`, s
 | Distribuidor | Difícil | 61 € | 494 € | 339 € · nota 36 |
 | Fábrica | Muy difícil | 38 € | 797 € | 646 € · nota 20 |
 
-## El latigazo, en cifras
+## El efecto látigo, en cifras
 
 Con los cuatro eslabones en manos de los bots:
 
@@ -78,13 +78,13 @@ La página «Análisis» del informe de Power BI repite la cadena de bots en cin
 | Pruebas | Python y Node | La web da lo mismo que el motor en 53 partidas (46.056 valores). El DAX, traducido a Python, coincide en 44.928 valores. En Power BI Desktop, 40 partidas dan lo mismo que el motor. |
 | Diseño | Tema claro | Panel esmerilado con tarjetas blancas, azulejos de color, gráficos con degradado y pastilla, una tarjeta naranja para lo importante y botón negro. Letra Segoe UI Variable (en Windows 11; en otros sistemas, la del sistema). |
 
-Las decisiones de diseño del DAX, el rendimiento y las pruebas están en las [notas técnicas](Prj4_Latigazo/README.md).
+Las decisiones de diseño del DAX, el rendimiento y las pruebas están en las [notas técnicas](Prj4_Bullwhip/README.md).
 
 ## Jugar en Power BI
 
 Necesitas Power BI Desktop para Windows (versión de agosto de 2026 o posterior) y conexión a internet al abrir el informe.
 
-1. **Descarga o clona el repositorio y abre `Prj4_Latigazo.pbip`.** No hay datos que cargar ni que actualizar, porque todas las tablas son calculadas.
+1. **Descarga o clona el repositorio y abre `Prj4_Bullwhip.pbip`.** No hay datos que cargar ni que actualizar, porque todas las tablas son calculadas.
 2. **Elige papel** en la lista de la página de inicio y pulsa «Jugar como…».
 3. **Cada semana**, elige en el teclado cuántas cajas pides (de 0 a 48) y pulsa «Pedir». La página tarda entre 1,2 y 2 s en recalcular.
 4. **Botones.** En Power BI Desktop, la lista de papeles, «Jugar como…», «Pedir» y el resto de botones se pulsan con **Ctrl + clic**; publicado en el servicio, con un clic normal. El teclado responde a un clic normal.
@@ -93,10 +93,10 @@ Necesitas Power BI Desktop para Windows (versión de agosto de 2026 o posterior)
 
 ## Cambiar el reto y reconstruir
 
-Todo el reto está en [`Prj4_Latigazo/motor/escenario.json`](Prj4_Latigazo/motor/escenario.json): la demanda, los plazos, los costes, el stock inicial y los parámetros de los bots. Después de cambiarlo, reconstruye con Python 3.11 o posterior (la mejor partida necesita `numba` y `numpy`; lo demás, solo la biblioteca estándar):
+Todo el reto está en [`Prj4_Bullwhip/motor/escenario.json`](Prj4_Bullwhip/motor/escenario.json): la demanda, los plazos, los costes, el stock inicial y los parámetros de los bots. Después de cambiarlo, reconstruye con Python 3.11 o posterior (la mejor partida necesita `numba` y `numpy`; lo demás, solo la biblioteca estándar):
 
 ```
-cd Prj4_Latigazo
+cd Prj4_Bullwhip
 python herramientas/mejor_partida.py      # la mejor partida de cada papel (unos minutos)
 python herramientas/generar_web.py        # el reto y las referencias de la web
 python powerbi/construir_pbip.py          # el informe entero (con Power BI Desktop cerrado)
@@ -120,10 +120,10 @@ Si se lo pides a un agente de IA, [`AGENTS.md`](AGENTS.md) le dice qué tocar y 
 ## Estructura
 
 ```
-Prj4_Latigazo.pbip                  el juego en Power BI (ábrelo con Power BI Desktop)
-Prj4_Latigazo.Report/               28 páginas en PBIR, los marcadores y el tema (lo genera construir_pbip.py)
-Prj4_Latigazo.SemanticModel/        modelo en TMDL: 28 tablas calculadas, un grupo de cálculo y 143 medidas (también generado)
-Prj4_Latigazo/
+Prj4_Bullwhip.pbip                  el juego en Power BI (ábrelo con Power BI Desktop)
+Prj4_Bullwhip.Report/               28 páginas en PBIR, los marcadores y el tema (lo genera construir_pbip.py)
+Prj4_Bullwhip.SemanticModel/        modelo en TMDL: 28 tablas calculadas, un grupo de cálculo y 143 medidas (también generado)
+Prj4_Bullwhip/
   motor/                            reglas de referencia (motor.py), reto (escenario.json) y mejor partida
   herramientas/                     mejor partida, datos de la web, servidor local, capturas e imagen para enlaces
   powerbi/                          generador del informe: simulación en DAX, medidas y HTML, tema
@@ -134,7 +134,7 @@ AGENTS.md                           guía para agentes de IA (CLAUDE.md la impor
 
 ## Aviso
 
-Latigazo es un juego original: las reglas, los textos, las cifras y el diseño son propios. Las cajas, los costes y la demanda son ficticios y no representan a ninguna empresa. Los bots siguen un tipo de regla descrito en la literatura, con parámetros propios; no reproducen datos de ningún experimento.
+Bullwhip es un juego original: las reglas, los textos, las cifras y el diseño son propios. Las cajas, los costes y la demanda son ficticios y no representan a ninguna empresa. Los bots siguen un tipo de regla descrito en la literatura, con parámetros propios; no reproducen datos de ningún experimento.
 
 ## Referencias
 

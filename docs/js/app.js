@@ -1,4 +1,4 @@
-// Latigazo · la web. Pantallas: inicio (elegir papel), reglas, partida y resultado.
+// Bullwhip · la web. Pantallas: inicio (elegir papel), reglas, partida y resultado.
 // Todo el estado de la partida son los pedidos del jugador: se guardan en el navegador y la partida se rehace con el motor.
 import { Cadena, PAPELES } from './motor.js';
 import { ESCENARIO, REFERENCIAS } from './escenario.js';
@@ -6,8 +6,8 @@ import { TEXTOS } from './textos.js';
 import * as G from './graficos.js';
 import { compartir, copiar, descargarImagen, urlJuego } from './compartir.js';
 
-const REPO = 'https://github.com/santiagomoya1d-dotcom/powerbi-latigazo';
-const PREFIJO = 'latigazo.v1.';
+const REPO = 'https://github.com/santiagomoya1d-dotcom/powerbi-bullwhip';
+const PREFIJO = 'bullwhip.v1.';
 const pantalla = document.getElementById('pantalla');
 const pie = document.getElementById('pie');
 const escritorio = matchMedia('(min-width: 1100px)');
@@ -138,8 +138,8 @@ function cabecera(actual) {
     `<a href="#${r}"${actual === r ? ' aria-current="page"' : ''}${bloqueado ? ' aria-disabled="true" tabindex="-1"' : ''}>${bloqueado ? ico('candado') : ''}${texto}</a>`;
   const avatar = enCurso || terminada ? `<span class="avatar t-${clave()}" title="${T_.papel[clave()]}">${ico(clave())}</span>` : '';
   return `<header class="cabecera">
-    <a class="marca" href="#inicio">Latigazo</a>
-    <nav class="nav" aria-label="Latigazo">
+    <a class="marca" href="#inicio">Bullwhip</a>
+    <nav class="nav" aria-label="Bullwhip">
       ${enlace('partida', T_.nav.partida, true, !enCurso)}
       ${enlace('reglas', T_.nav.reglas, true, false)}
       ${enlace('resultado', T_.nav.resultado, true, !terminada)}
@@ -519,7 +519,7 @@ function pintarResultado() {
     <p class="chico" style="margin:0">${T_.mejorExplica}</p>`;
   const moraleja = `<div class="aviso aviso-grande">${circulos()}<span><span class="p">${ico('bombilla')}${T_.destapada}</span></span><div class="texto">${T_.moraleja(r.maxC, r.maxF, r.minF)}</div><div class="segmentos"><i class="on"></i><i class="on"></i><i class="on"></i></div></div>`;
   const tarjetaCompartir = `<div class="aviso tarjeta-compartir">${circulos()}
-      <div style="position:relative"><div class="marca" style="font-size:26px;color:#fff">Latigazo</div><span class="p" style="margin-top:8px">${T_.subtitulo}</span></div>
+      <div style="position:relative"><div class="marca" style="font-size:26px;color:#fff">Bullwhip</div><span class="p" style="margin-top:8px">${T_.subtitulo}</span></div>
       <div style="position:relative"><div style="font-size:13px;opacity:.9">${T_.imgPapel(r.k, ESCENARIO.semanas)}</div><div class="grande num">${euros(r.coste)}</div><div style="font-size:14px;margin-top:6px">${T_.imgNota(r.nota, euros(r.mejor))}</div></div>
       <div style="position:relative"><div class="codigo">${G.codigo(r.pedidos[r.p], ESCENARIO.semanas, { maximo: Math.max(20, ...r.pedidos[r.p]), pre: pre() })}</div><div style="font-size:12px;margin-top:8px;opacity:.9">${T_.imgPie}</div></div>
     </div>`;
@@ -564,7 +564,7 @@ function datosCompartir() {
     texto: T_.textoCompartir(r.k, euros(r.coste), r.nota, euros(r.tipico), euros(r.mejor), urlJuego()),
     datosImagen: { papel: T_.imgPapel(r.k, ESCENARIO.semanas), coste: euros(r.coste), nota: T_.imgNota(r.nota, euros(r.mejor)),
                    pedidos: r.pedidos[r.p], subtitulo: T_.subtitulo, pie: T_.imgPie },
-    nombreArchivo: `latigazo-${r.k}-${r.coste}.png`
+    nombreArchivo: `bullwhip-${r.k}-${r.coste}.png`
   };
 }
 

@@ -1,4 +1,4 @@
-// Generado por Prj4_Latigazo/herramientas/generar_web.py a partir de Prj4_Latigazo/motor: no editar a mano.
+// Generado por Prj4_Bullwhip/herramientas/generar_web.py a partir de Prj4_Bullwhip/motor: no editar a mano.
 export const ESCENARIO = {"nombre": "Reto oficial", "semanas": 24, "eslabones": ["tienda", "mayorista", "distribuidor", "fabrica"], "plazo_camion": 2, "stock_inicial": 12, "camiones_iniciales": [10, 10], "pedido_inicial": 10, "coste_stock": 1, "coste_pendiente": 3, "pedido_maximo": 99, "demanda": [10, 10, 9, 10, 13, 12, 11, 12, 13, 12, 12, 11, 12, 13, 12, 12, 11, 12, 12, 13, 12, 11, 12, 12], "bot": {"prevision_inicial": 10, "suavizado": 0.4, "ajuste_stock": 0.35, "peso_camino": 0.3, "stock_objetivo": 12}};
 // Referencias de cada papel (0 tienda, 1 mayorista, 2 distribuidor, 3 fábrica):
 // «mejor» = la partida de menor coste que ha encontrado el ordenador; «tipico» = un bot en tu puesto.

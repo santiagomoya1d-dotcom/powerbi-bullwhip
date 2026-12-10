@@ -20,7 +20,7 @@ export function dibujarImagen({ papel, coste, nota, pedidos, marca, subtitulo, p
     g.strokeStyle = `rgba(255,255,255,${a})`; g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.stroke();
   }
   g.fillStyle = '#fff'; g.textBaseline = 'alphabetic';
-  g.font = `700 84px ${FUENTE}`; g.fillText('Latigazo', 84, 168);
+  g.font = `700 84px ${FUENTE}`; g.fillText('Bullwhip', 84, 168);
   // pastilla del subtítulo
   g.font = `500 34px ${FUENTE}`;
   const ws = g.measureText(subtitulo).width;
@@ -56,11 +56,11 @@ export async function compartir({ texto, datosImagen, nombreArchivo, avisar, tex
   const archivo = blob ? new File([blob], nombreArchivo, { type: 'image/png' }) : null;
   try {
     if (archivo && navigator.canShare && navigator.canShare({ files: [archivo] })) {
-      await navigator.share({ files: [archivo], text: texto, title: 'Latigazo' });
+      await navigator.share({ files: [archivo], text: texto, title: 'Bullwhip' });
       return;
     }
     if (navigator.share) {
-      await navigator.share({ text: texto, title: 'Latigazo' });
+      await navigator.share({ text: texto, title: 'Bullwhip' });
       return;
     }
   } catch (e) {

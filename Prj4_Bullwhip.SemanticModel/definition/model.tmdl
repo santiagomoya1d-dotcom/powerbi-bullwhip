@@ -1,0 +1,44 @@
+/// Bullwhip: el juego del efecto látigo, jugable dentro de Power BI. Datos ficticios.
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: es-ES
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["MCP-PBIModeling","DevMode"]
+
+ref table 'Pedido S01'
+ref table 'Pedido S02'
+ref table 'Pedido S03'
+ref table 'Pedido S04'
+ref table 'Pedido S05'
+ref table 'Pedido S06'
+ref table 'Pedido S07'
+ref table 'Pedido S08'
+ref table 'Pedido S09'
+ref table 'Pedido S10'
+ref table 'Pedido S11'
+ref table 'Pedido S12'
+ref table 'Pedido S13'
+ref table 'Pedido S14'
+ref table 'Pedido S15'
+ref table 'Pedido S16'
+ref table 'Pedido S17'
+ref table 'Pedido S18'
+ref table 'Pedido S19'
+ref table 'Pedido S20'
+ref table 'Pedido S21'
+ref table 'Pedido S22'
+ref table 'Pedido S23'
+ref table 'Pedido S24'
+ref table Papel
+ref table 'Mejor partida'
+ref table 'Página'
+ref table Escenarios
+ref table Medidas
+
