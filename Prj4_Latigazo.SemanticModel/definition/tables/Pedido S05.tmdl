@@ -1,0 +1,17 @@
+/// Valores del teclado de pedido de la semana 5 (0–48 cajas).
+table 'Pedido S05'
+	lineageTag: 4642c0bb-27cc-539e-96d7-ccd76f05a917
+
+	column Cajas
+		dataType: int64
+		formatString: 0
+		lineageTag: ea9c3026-238f-5e6d-b28b-94d23df683d1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cajas]
+
+	partition 'Pedido S05' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 48, 1 ), "Cajas", [Value] )
+

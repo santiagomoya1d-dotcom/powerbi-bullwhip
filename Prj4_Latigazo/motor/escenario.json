@@ -1,0 +1,20 @@
+{
+  "nombre": "Reto oficial",
+  "semanas": 24,
+  "eslabones": ["tienda", "mayorista", "distribuidor", "fabrica"],
+  "plazo_camion": 2,
+  "stock_inicial": 12,
+  "camiones_iniciales": [10, 10],
+  "pedido_inicial": 10,
+  "coste_stock": 1,
+  "coste_pendiente": 3,
+  "pedido_maximo": 99,
+  "demanda": [10, 10, 9, 10, 13, 12, 11, 12, 13, 12, 12, 11, 12, 13, 12, 12, 11, 12, 12, 13, 12, 11, 12, 12],
+  "bot": {
+    "prevision_inicial": 10,
+    "suavizado": 0.4,
+    "ajuste_stock": 0.35,
+    "peso_camino": 0.3,
+    "stock_objetivo": 12
+  }
+}

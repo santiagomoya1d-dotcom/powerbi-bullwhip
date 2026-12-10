@@ -1,0 +1,205 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "semana22",
+  "displayName": "semana22",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#AEB6C4'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#8E99AE'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "filtroSemana22",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Página"
+              }
+            },
+            "Property": "Semana"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "Página",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "Semana"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "22L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "isLockedInViewMode": true
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "s22",
+      "target": "fondo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "kpiStock",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "kpiDebes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "kpiCosteSemana",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "kpiCosteAcumulado",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "saldo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "estaSemana",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "servicio",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "movimientos",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "amplificas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "aviso",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "teDebe",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "lleganEn2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "enCamino",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "tePidieron",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "media4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s22",
+      "target": "decision",
+      "type": "NoFilter"
+    }
+  ]
+}

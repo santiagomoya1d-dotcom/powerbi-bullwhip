@@ -1,0 +1,17 @@
+/// Valores del teclado de pedido de la semana 13 (0–48 cajas).
+table 'Pedido S13'
+	lineageTag: 591f3a61-5a9f-5266-9ead-5d8c6919b686
+
+	column Cajas
+		dataType: int64
+		formatString: 0
+		lineageTag: 0224165c-a046-58b1-867c-f2aef7977dd1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cajas]
+
+	partition 'Pedido S13' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 48, 1 ), "Cajas", [Value] )
+

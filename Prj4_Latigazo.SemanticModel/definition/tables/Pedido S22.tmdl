@@ -1,0 +1,17 @@
+/// Valores del teclado de pedido de la semana 22 (0–48 cajas).
+table 'Pedido S22'
+	lineageTag: 7475f49b-dad6-52f1-9441-6764639c2f82
+
+	column Cajas
+		dataType: int64
+		formatString: 0
+		lineageTag: 180dbb71-1939-56b1-8ac8-7ad58b25b71a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cajas]
+
+	partition 'Pedido S22' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 48, 1 ), "Cajas", [Value] )
+

@@ -1,0 +1,143 @@
+/// Los cuatro papeles, de la fábrica a la tienda. Es un grupo de cálculo: con un papel elegido, cada tarjeta de las páginas se calcula con su versión para ese papel (carpetas «Por papel»), así que Power BI solo prepara la cadena de ese papel.
+table Papel
+	lineageTag: 828f7b17-ab0b-5dc9-add5-e21a6e6d4508
+
+	calculationGroup
+
+		calculationItem 'Fábrica' =
+				SWITCH (
+				    TRUE (),
+				    ISSELECTEDMEASURE ( [Simulación] ), [Simulación · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · En stock] ), [HTML · Juego · En stock · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Debes] ), [HTML · Juego · Debes · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Coste de la semana] ), [HTML · Juego · Coste de la semana · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Coste acumulado] ), [HTML · Juego · Coste acumulado · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Saldo] ), [HTML · Juego · Saldo · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Esta semana] ), [HTML · Juego · Esta semana · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Tu servicio] ), [HTML · Juego · Tu servicio · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Movimientos] ), [HTML · Juego · Movimientos · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Amplificas] ), [HTML · Juego · Amplificas · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Aviso] ), [HTML · Juego · Aviso · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Te debe] ), [HTML · Juego · Te debe · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Llegan en 2 semanas] ), [HTML · Juego · Llegan en 2 semanas · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · En camino] ), [HTML · Juego · En camino · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Te pidieron] ), [HTML · Juego · Te pidieron · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Media 4 semanas] ), [HTML · Juego · Media 4 semanas · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Tu coste] ), [HTML · Resultado · Tu coste · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Nota] ), [HTML · Resultado · Nota · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · La cadena] ), [HTML · Resultado · La cadena · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Pedido más alto] ), [HTML · Resultado · Pedido más alto · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Referencias] ), [HTML · Resultado · Referencias · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Moraleja] ), [HTML · Resultado · Moraleja · Fábrica],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Compartir] ), [HTML · Resultado · Compartir · Fábrica],
+				    SELECTEDMEASURE ()
+				)
+			ordinal: 0
+
+		calculationItem Distribuidor =
+				SWITCH (
+				    TRUE (),
+				    ISSELECTEDMEASURE ( [Simulación] ), [Simulación · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · En stock] ), [HTML · Juego · En stock · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Debes] ), [HTML · Juego · Debes · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Coste de la semana] ), [HTML · Juego · Coste de la semana · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Coste acumulado] ), [HTML · Juego · Coste acumulado · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Saldo] ), [HTML · Juego · Saldo · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Esta semana] ), [HTML · Juego · Esta semana · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Tu servicio] ), [HTML · Juego · Tu servicio · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Movimientos] ), [HTML · Juego · Movimientos · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Amplificas] ), [HTML · Juego · Amplificas · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Aviso] ), [HTML · Juego · Aviso · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Te debe] ), [HTML · Juego · Te debe · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Llegan en 2 semanas] ), [HTML · Juego · Llegan en 2 semanas · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · En camino] ), [HTML · Juego · En camino · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Te pidieron] ), [HTML · Juego · Te pidieron · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Media 4 semanas] ), [HTML · Juego · Media 4 semanas · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Tu coste] ), [HTML · Resultado · Tu coste · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Nota] ), [HTML · Resultado · Nota · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · La cadena] ), [HTML · Resultado · La cadena · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Pedido más alto] ), [HTML · Resultado · Pedido más alto · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Referencias] ), [HTML · Resultado · Referencias · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Moraleja] ), [HTML · Resultado · Moraleja · Distribuidor],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Compartir] ), [HTML · Resultado · Compartir · Distribuidor],
+				    SELECTEDMEASURE ()
+				)
+			ordinal: 1
+
+		calculationItem Mayorista =
+				SWITCH (
+				    TRUE (),
+				    ISSELECTEDMEASURE ( [Simulación] ), [Simulación · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · En stock] ), [HTML · Juego · En stock · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Debes] ), [HTML · Juego · Debes · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Coste de la semana] ), [HTML · Juego · Coste de la semana · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Coste acumulado] ), [HTML · Juego · Coste acumulado · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Saldo] ), [HTML · Juego · Saldo · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Esta semana] ), [HTML · Juego · Esta semana · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Tu servicio] ), [HTML · Juego · Tu servicio · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Movimientos] ), [HTML · Juego · Movimientos · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Amplificas] ), [HTML · Juego · Amplificas · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Aviso] ), [HTML · Juego · Aviso · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Te debe] ), [HTML · Juego · Te debe · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Llegan en 2 semanas] ), [HTML · Juego · Llegan en 2 semanas · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · En camino] ), [HTML · Juego · En camino · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Te pidieron] ), [HTML · Juego · Te pidieron · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Media 4 semanas] ), [HTML · Juego · Media 4 semanas · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Tu coste] ), [HTML · Resultado · Tu coste · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Nota] ), [HTML · Resultado · Nota · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · La cadena] ), [HTML · Resultado · La cadena · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Pedido más alto] ), [HTML · Resultado · Pedido más alto · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Referencias] ), [HTML · Resultado · Referencias · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Moraleja] ), [HTML · Resultado · Moraleja · Mayorista],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Compartir] ), [HTML · Resultado · Compartir · Mayorista],
+				    SELECTEDMEASURE ()
+				)
+			ordinal: 2
+
+		calculationItem Tienda =
+				SWITCH (
+				    TRUE (),
+				    ISSELECTEDMEASURE ( [Simulación] ), [Simulación · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · En stock] ), [HTML · Juego · En stock · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Debes] ), [HTML · Juego · Debes · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Coste de la semana] ), [HTML · Juego · Coste de la semana · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Coste acumulado] ), [HTML · Juego · Coste acumulado · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Saldo] ), [HTML · Juego · Saldo · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Esta semana] ), [HTML · Juego · Esta semana · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Tu servicio] ), [HTML · Juego · Tu servicio · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Movimientos] ), [HTML · Juego · Movimientos · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Amplificas] ), [HTML · Juego · Amplificas · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Aviso] ), [HTML · Juego · Aviso · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Te debe] ), [HTML · Juego · Te debe · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Llegan en 2 semanas] ), [HTML · Juego · Llegan en 2 semanas · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · En camino] ), [HTML · Juego · En camino · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Te pidieron] ), [HTML · Juego · Te pidieron · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Juego · Media 4 semanas] ), [HTML · Juego · Media 4 semanas · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Tu coste] ), [HTML · Resultado · Tu coste · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Nota] ), [HTML · Resultado · Nota · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · La cadena] ), [HTML · Resultado · La cadena · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Pedido más alto] ), [HTML · Resultado · Pedido más alto · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Referencias] ), [HTML · Resultado · Referencias · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Moraleja] ), [HTML · Resultado · Moraleja · Tienda],
+				    ISSELECTEDMEASURE ( [HTML · Resultado · Compartir] ), [HTML · Resultado · Compartir · Tienda],
+				    SELECTEDMEASURE ()
+				)
+			ordinal: 3
+
+	column Papel
+		dataType: string
+		lineageTag: 66cee0e9-3e23-55fb-8a12-6f9bac6635dd
+		summarizeBy: none
+		sourceColumn: Name
+		sortByColumn: Orden
+
+	column Orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 967c3e04-8ed7-5bd8-8d4b-40f6fc5e2dcb
+		summarizeBy: sum
+		sourceColumn: Ordinal
+
+	partition Papel = calculationGroup
+

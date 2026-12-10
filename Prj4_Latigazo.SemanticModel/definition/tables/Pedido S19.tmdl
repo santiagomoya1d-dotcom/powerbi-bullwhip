@@ -1,0 +1,17 @@
+/// Valores del teclado de pedido de la semana 19 (0–48 cajas).
+table 'Pedido S19'
+	lineageTag: 87a41977-f136-50cb-b313-f81baa795bb7
+
+	column Cajas
+		dataType: int64
+		formatString: 0
+		lineageTag: d4ce2b84-acb4-5594-90b5-3a73fc4729c9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cajas]
+
+	partition 'Pedido S19' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 48, 1 ), "Cajas", [Value] )
+

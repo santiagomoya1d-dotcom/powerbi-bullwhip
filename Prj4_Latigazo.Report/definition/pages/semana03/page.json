@@ -1,0 +1,205 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "semana03",
+  "displayName": "semana03",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#AEB6C4'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#8E99AE'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "filtroSemana03",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Página"
+              }
+            },
+            "Property": "Semana"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "Página",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "Semana"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "3L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "isLockedInViewMode": true
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "s03",
+      "target": "fondo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "kpiStock",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "kpiDebes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "kpiCosteSemana",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "kpiCosteAcumulado",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "saldo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "estaSemana",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "servicio",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "movimientos",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "amplificas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "aviso",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "teDebe",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "lleganEn2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "enCamino",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "tePidieron",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "media4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s03",
+      "target": "decision",
+      "type": "NoFilter"
+    }
+  ]
+}

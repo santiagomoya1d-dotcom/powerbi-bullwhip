@@ -1,0 +1,205 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "semana23",
+  "displayName": "semana23",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#AEB6C4'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#8E99AE'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "filtroSemana23",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Página"
+              }
+            },
+            "Property": "Semana"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "Página",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "Semana"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "23L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "isLockedInViewMode": true
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "s23",
+      "target": "fondo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "kpiStock",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "kpiDebes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "kpiCosteSemana",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "kpiCosteAcumulado",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "saldo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "estaSemana",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "servicio",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "movimientos",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "amplificas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "aviso",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "teDebe",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "lleganEn2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "enCamino",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "tePidieron",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "media4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "s23",
+      "target": "decision",
+      "type": "NoFilter"
+    }
+  ]
+}

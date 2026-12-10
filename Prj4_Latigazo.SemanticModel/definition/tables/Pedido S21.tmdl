@@ -1,0 +1,17 @@
+/// Valores del teclado de pedido de la semana 21 (0–48 cajas).
+table 'Pedido S21'
+	lineageTag: ed95c707-f7c5-5979-a051-81634bb3e9c9
+
+	column Cajas
+		dataType: int64
+		formatString: 0
+		lineageTag: d5405279-9ee1-5a66-81f9-71d7d3b054a4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Cajas]
+
+	partition 'Pedido S21' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 0, 48, 1 ), "Cajas", [Value] )
+

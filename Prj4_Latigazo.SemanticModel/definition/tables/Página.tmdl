@@ -1,0 +1,18 @@
+/// Semana de cada página de la partida (cada página filtra la suya).
+table 'Página'
+	isHidden
+	lineageTag: 16fbe091-8e34-539c-8c8f-97685e889082
+
+	column Semana
+		dataType: int64
+		formatString: 0
+		lineageTag: 26a8ebe4-9952-5f1c-b039-8aad591c8b15
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Semana]
+
+	partition 'Página' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS ( GENERATESERIES ( 1, 24, 1 ), "Semana", [Value] )
+

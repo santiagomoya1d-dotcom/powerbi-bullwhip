@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Prj4_Latigazo"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "aa9fe1e4-1ce3-54bc-873d-9b0b0696ad68"
+  }
+}
